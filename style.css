@@ -1,0 +1,30 @@
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+}
+
+p {
+    color: darkblue;
+    text-transform: uppercase;
+}
+.about {
+    background-color: lightgray;
+    padding: 20px;
+    width: 500px;
+    margin: 20px auto;
+}
+.card{
+    border: 1px solid black;
+    border-radius: 0.5rem;
+    padding: 5px;
+}
+.card img{
+    width: 100%;
+    height: auto;
+}
+.wrapper{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1rem;
+}
